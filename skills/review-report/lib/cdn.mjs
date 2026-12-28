@@ -6,20 +6,20 @@
 // a version bump replaces url and integrity together, computed from the exact file served.
 export const CDN = {
   hljs: {
-    url: 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js',
-    integrity: 'sha384-wjfDDhOPPdjtva8vWBhWeVprSpmxisEu5aYT3q1JyACqXpdKpo3PWZTMVq24MBix',
+    url: 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/highlight.min.js',
+    integrity: 'sha384-UMsiOjbmGv1ol2vjUtOTDPN71jmOgxg9XMx1COgalJlvYvOoWBCdSHphcif+1FuY',
   },
   hljsLight: {
-    url: 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/github.min.css',
+    url: 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/github.min.css',
     integrity: 'sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L',
   },
   hljsDark: {
-    url: 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/github-dark.min.css',
+    url: 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/github-dark.min.css',
     integrity: 'sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH',
   },
   mermaid: {
-    url: 'https://cdn.jsdelivr.net/npm/mermaid@12.2.0/dist/mermaid.min.js',
-    integrity: 'sha384-8xUhuLNMjW/cI2Dacg3DR4WliYznvIg0LVG1stctThKD/YVrJFI9TNCFxft5NYgp',
+    url: 'https://cdn.jsdelivr.net/npm/mermaid@13.0.0/dist/mermaid.min.js',
+    integrity: 'sha384-TxQHtmX41zT7+Usuq2Lc2q3Scx8O5jnvSSzQp9Gc4i6ikEsihcZ8gi3eLehP3b5F',
   },
 };
 
